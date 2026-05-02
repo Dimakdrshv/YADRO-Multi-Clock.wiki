@@ -1,2 +1,8 @@
-⚡ YADRO Multi Clock  
-MIK32 AMUR • Embedded Firmware Project
+⚡ **YADRO Multi Clock**  
+Embedded firmware project based on **MIK32 AMUR**
+
+👨‍💻 Author: [Dmitry Kedrishov](https://github.com/Dimakdrshv)
+
+📦 Repository: [YADRO-Multi-Clock](https://github.com/Dimakdrshv/YADRO-Multi-Clock)
+
+📄 License: MIT License
