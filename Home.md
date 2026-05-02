@@ -6,4 +6,5 @@
 
 * [Описание проекта](Project-Overview)
 * [Используемое оборудование](Project-Hardware)
+* [Архитектура прошивки](Project-Firmware)
 * [Используемые источники](References)
