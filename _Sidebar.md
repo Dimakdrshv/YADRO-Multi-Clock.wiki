@@ -21,10 +21,10 @@
 ## 💻 Project Firmware
 - [Архитектура прошивки](Project-Firmware)
   - [Структура проекта](Project-Firmware#структура-проекта)
-  - [Платформа](Project-Firmware#уровень-платформа)
-  - [Драйверы](Project-Firmware#уровень-драйвер)
-  - [Сервисы](Project-Firmware#уровень-сервис)
-  - [Приложение](Project-Firmware#уровень-приложение)
+  - [Платформа](Project-Firmware#уровень-"платформа")
+  - [Драйверы](Project-Firmware#уровень-"драйвер")
+  - [Сервисы](Project-Firmware#уровень-"сервис")
+  - [Приложение](Project-Firmware#уровень-"приложение")
   - [Вспомогательные файлы](Project-Firmware#вспомогательные-файлы)
 
 ## 📚 References
