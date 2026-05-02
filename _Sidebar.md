@@ -1,8 +1,22 @@
+## 🏠 Home
+- [YADRO Multi Clock Wiki](Home)
+  - [Содержание](Home#содержание)
 
-🏠 [Домашняя страница](Home)
+## 🔧 Project Hardware
+- [Используемое оборудование](Project-Hardware)
+  - [Компоненты системы](Project-Hardware#компоненты-системы)
+  - [Схема подключения](Project-Hardware#схема-подключения)
+    - [LCD 16x2 (I2C)](Project-Hardware#lcd-16x2-i2c)
+    - [DHT11](Project-Hardware#dht11)
+    - [Buzzer](Project-Hardware#buzzer)
+    - [Общий вид подключения](Project-Hardware#общий-вид-подключения)
 
-📘 [Описание проекта](Project-Overview)
+## 📘 Project Overview
+- [Описание проекта](Project-Overview)
+  - [Название проекта](Project-Overview#название-проекта)
+  - [Цели разработки](Project-Overview#цели-разработки)
+  - [Основные функции системы](Project-Overview#основные-функции-системы)
+  - [Поддерживаемые UART-команды](Project-Overview#поддерживаемые-uart-команды)
 
-🔧 [Используемое оборудование](Project-Hardware)
-
-📚 [Используемые источники](References)
+## 📚 References
+- [Список используемой литературы](References)
