@@ -1,1 +1,9 @@
-Welcome to the YADRO-Multi-Clock wiki!
+# YADRO Multi Clock Wiki
+
+Документация проекта многорежимных часов на базе микроконтроллера MIK32 Амур.
+
+# Содержание
+
+## Общая информация
+* [Описание проекта](Project-Overview)
+* [Используемое оборудование](Project-Hardware)
