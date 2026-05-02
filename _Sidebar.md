@@ -2,6 +2,13 @@
 - [YADRO Multi Clock Wiki](Home)
   - [Содержание](Home#содержание)
 
+## 📘 Project Overview
+- [Описание проекта](Project-Overview)
+  - [Название проекта](Project-Overview#название-проекта)
+  - [Цели разработки](Project-Overview#цели-разработки)
+  - [Основные функции системы](Project-Overview#основные-функции-системы)
+  - [Поддерживаемые UART-команды](Project-Overview#поддерживаемые-uart-команды)
+
 ## 🔧 Project Hardware
 - [Используемое оборудование](Project-Hardware)
   - [Компоненты системы](Project-Hardware#компоненты-системы)
@@ -10,13 +17,6 @@
     - [DHT11](Project-Hardware#dht11)
     - [Buzzer](Project-Hardware#buzzer)
     - [Общий вид подключения](Project-Hardware#общий-вид-подключения)
-
-## 📘 Project Overview
-- [Описание проекта](Project-Overview)
-  - [Название проекта](Project-Overview#название-проекта)
-  - [Цели разработки](Project-Overview#цели-разработки)
-  - [Основные функции системы](Project-Overview#основные-функции-системы)
-  - [Поддерживаемые UART-команды](Project-Overview#поддерживаемые-uart-команды)
 
 ## 📚 References
 - [Список используемой литературы](References)
