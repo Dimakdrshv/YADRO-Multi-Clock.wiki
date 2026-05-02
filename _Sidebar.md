@@ -1,11 +1,8 @@
-## Home
-- [YADRO Multi Clock Wiki](Home)
 
-## Project Overview
-- [Описание проекта](Project-Overview)
+🏠 [Домашняя страница](Home)
 
-## Project Hardware
-- [Используемое оборудование](Project-Hardware)
+📘 [Описание проекта](Project-Overview)
 
-## References
-- [Используемые источники](References)
+🔧 [Используемое оборудование](Project-Hardware)
+
+📚 [Используемые источники](References)
