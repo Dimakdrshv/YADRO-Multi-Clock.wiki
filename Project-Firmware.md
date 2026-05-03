@@ -150,7 +150,7 @@ YADRO-Multi-Clock/
 Дополнительно следует обратить внимание на конфигурацию выводов интерфейса `I2C`, в частности на активацию внутренних подтягивающих резисторов, необходимых для корректного функционирования шины. Необходимость данной настройки обусловлена требованиями временных диаграмм и особенностями работы интерфейса, представленными на соответствующих схемах и рисунках:
 
 <img width="684" height="246" alt="image" src="https://github.com/user-attachments/assets/e826ffe1-89f1-4a8d-8112-b3e9ef5d3141" />
-<img width="1181" height="666" alt="image" src="https://github.com/user-attachments/assets/0e21b57e-2096-4792-af93-673100f97231" />
+<img width="684" alt="image" src="https://github.com/user-attachments/assets/0e21b57e-2096-4792-af93-673100f97231" />
 
 Более подробно с `PAD_CONFIG` можно ознакомиться в главе 3.14, раздел 3.14.1: [MIK32_datasheet_v2.2.2.pdf](https://github.com/user-attachments/files/27313762/MIK32_datasheet_v2.2.2.pdf)
 
