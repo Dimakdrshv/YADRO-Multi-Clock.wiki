@@ -26,7 +26,7 @@
     - [clock_control.h / clock_control.c](Project-Firmware#clock_controlh-clock_controlc)
     - [pad_config.h / pad_config.c](Project-Firmware#pad_configh-pad_configc)
     - [epic_irq.h / epic_irq.c](Project-Firmware#epic_irqh-epic_irqc)
-    - [irq_dispatch.h / irq_dispatch.c](Project-Firmware#irq_dispatcherh-irq_dispatcherc)
+    - [irq_dispatcher.h / irq_dispatcher.c](Project-Firmware#irq_dispatcherh-irq_dispatcherc)
     - [mtimer.h / mtimer.c](Project-Firmware#mtimerh-mtimerc)
     - [system.h / system.c](Project-Firmware#systemh-systemc)
   - [Уровень драйверов](Project-Firmware#уровень-драйверов)
