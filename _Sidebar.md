@@ -22,7 +22,7 @@
 - [Архитектура прошивки](Project-Firmware)
   - [Структура проекта](Project-Firmware#структура-проекта)
     - [io_mapping.h](Project-Firmware#io_mappingh)
-    - [clock_control.h / clock_control.c](Project-Firmware#clock_controlh--clock_controlc)
+    - [clock_control.h / clock_control.c](Project-Firmware#clock_control.h-clock_control.c)
     - [pad_config.h / pad_config.c](Project-Firmware#pad_configh--pad_configc)
     - [epic_irq.h / epic_irq.c](Project-Firmware#epic_irqh--epic_irqc)
     - [irq_dispatch.h / irq_dispatch.c](Project-Firmware#irq_dispatchh--irq_dispatchc)
