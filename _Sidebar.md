@@ -21,6 +21,7 @@
 ## 💻 Project Firmware
 - [Архитектура прошивки](Project-Firmware)
   - [Структура проекта](Project-Firmware#структура-проекта)
+  - [Уровень платформы](Project-Firmware#уровень-платформы)
     - [io_mapping.h](Project-Firmware#io_mappingh)
     - [clock_control.h / clock_control.c](Project-Firmware#clock_controlh-clock_controlc)
     - [pad_config.h / pad_config.c](Project-Firmware#pad_configh-pad_configc)
@@ -28,7 +29,6 @@
     - [irq_dispatch.h / irq_dispatch.c](Project-Firmware#irq_dispatchh-irq_dispatchc)
     - [mtimer.h / mtimer.c](Project-Firmware#mtimerh-mtimerc)
     - [system.h / system.c](Project-Firmware#systemh-systemc)
-  - [Уровень платформы](Project-Firmware#уровень-платформы)
   - [Уровень драйверов](Project-Firmware#уровень-драйверов)
   - [Уровень сервисов](Project-Firmware#уровень-сервисов)
   - [Уровень приложения](Project-Firmware#уровень-приложения)
