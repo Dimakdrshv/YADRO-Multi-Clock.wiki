@@ -180,6 +180,7 @@ YADRO-Multi-Clock/
 Более подробно можно ознакомится в следующих источниках:
 1. [MIK32_datasheet_v2.2.2.pdf](https://github.com/user-attachments/files/27313762/MIK32_datasheet_v2.2.2.pdf) глава 3.11.
 2. [scr1_eas.pdf](https://github.com/user-attachments/files/27314199/scr1_eas.pdf) глава 3.2.4, разделы 3.2.4.5 и 3.2.4.7.
+3. https://github.com/MikronMIK32 (библиотека HAL).
 
 ### irq_dispatcher.h irq_dispatcher.c
 
