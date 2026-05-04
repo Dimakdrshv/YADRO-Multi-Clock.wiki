@@ -505,7 +505,9 @@ uint8_t delay = 3u;
 
 В заключение отвечу на вопрос: как определить адрес устройства на линии? Ответ - в соответствии с даташитом на устройство. В моем случае это переходник, который встроен в LCD -> PCF8574T, вот картинка:
 
-<img width="563" height="267" alt="image" src="https://github.com/user-attachments/assets/635f6c1d-1481-449e-b1de-2a439abd4c9e" />
+<p align="center">
+  <img width="563" height="267" alt="image" src="https://github.com/user-attachments/assets/635f6c1d-1481-449e-b1de-2a439abd4c9e" />
+</p>
 
 ### lcd_driver.h lcd_driver.c
 
