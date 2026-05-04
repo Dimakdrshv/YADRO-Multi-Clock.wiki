@@ -25,7 +25,7 @@
     - [LCD 16x2 (I2C)](Project-Hardware#lcd-16x2-i2c)
     - [DHT11](Project-Hardware#dht11)
     - [Buzzer](Project-Hardware#buzzer)
-    - [Общий вид подключения](Project-Hardware#общий-вид-подключения)
+  - [Общий вид подключения](Project-Hardware#общий-вид-подключения)
 
 ## 💻 Project Firmware
 - [Архитектура прошивки](Project-Firmware)
