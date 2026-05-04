@@ -2,15 +2,6 @@
 - [YADRO Multi Clock Wiki](Home)
   - [Обобщенное содержание](Home#обобщенное-содержание)
 
-## ✅ Getting Started
-- [Установка и запуск](Getting-Started)
-  - [Установка](Getting-Started#-установка)
-  - [Настройка отладчика (Windows)](Getting-Started#-настройка-отладчика-windows)
-  - [Запуск](Getting-Started#-запуск)
-  - [Сборка](Getting-Started#-сборка)
-  - [Загрузка прошивки](Getting-Started#-загрузка-прошивки)
-  - [CoolTerm](Getting-Started#-coolterm)
-
 ## 📘 Project Overview
 - [Описание проекта](Project-Overview)
   - [Название проекта](Project-Overview#название-проекта)
@@ -46,6 +37,15 @@
     - [app_events.h](Project-Firmware#app_eventsh)
     - [app_controller.h / app_controller.c](Project-Firmware#app_controllerh-app_controllerc)
   - [Вспомогательные файлы](Project-Firmware#вспомогательные-файлы)
+
+## ✅ Getting Started
+- [Установка и запуск](Getting-Started)
+  - [Установка](Getting-Started#-установка)
+  - [Настройка отладчика (Windows)](Getting-Started#-настройка-отладчика-windows)
+  - [Запуск](Getting-Started#-запуск)
+  - [Сборка](Getting-Started#-сборка)
+  - [Загрузка прошивки](Getting-Started#-загрузка-прошивки)
+  - [CoolTerm](Getting-Started#-coolterm)
 
 ## 📚 References
 - [Список используемой литературы](References)
