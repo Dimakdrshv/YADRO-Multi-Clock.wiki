@@ -9,9 +9,7 @@
   - [Запуск](Getting-Started#запуск)
   - [Сборка](Getting-Started#сборка)
   - [Загрузка прошивки](Getting-Started#загрузка-прошивки)
-  - [Serial Monitor](Getting-Started#serial-monitor)
-  - [Отладка](Getting-Started#отладка)
-  - [Objdump](Getting-Started#objdump-анализ-прошивки)
+  - [CoolTerm](Getting-Started#coolterm)
 
 ## 📘 Project Overview
 - [Описание проекта](Project-Overview)
