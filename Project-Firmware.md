@@ -445,16 +445,9 @@ uint8_t delay = 3u;
 
 Задача: установить значения данных регистров, чтобы попасть в нужный режим и соответствовать таблицам:
 
-<table>
-  <tr>
-    <td>
-      <img width="730" height="477" alt="image" src="https://github.com/user-attachments/assets/5bccc13c-9140-4d0f-ba7a-50278a9af981" />
-    </td>
-    <td>
-      <img width="457" height="651" alt="image" src="https://github.com/user-attachments/assets/510afa83-4351-4147-a0a5-82c60dc8c92b" />
-    </td>
-  </tr>
-</table>
+<img width="730" height="477" alt="image" src="https://github.com/user-attachments/assets/5bccc13c-9140-4d0f-ba7a-50278a9af981" />
+
+<img width="457" height="651" alt="image" src="https://github.com/user-attachments/assets/510afa83-4351-4147-a0a5-82c60dc8c92b" />
 
 Вариант 1: Использовать онлайн калькулятор для расчета значений этих регистров. Вариант хороший, я использовал от STM32 - не получилось, потому что слишком агрессивная настройка, такое железо не прощает.
 
