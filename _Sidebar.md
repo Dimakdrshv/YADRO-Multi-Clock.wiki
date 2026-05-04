@@ -1,6 +1,6 @@
 ## 🏠 Home
 - [YADRO Multi Clock Wiki](Home)
-  - [Содержание](Home#содержание)
+  - [Навигация](Home#навигация)
 
 ## ✅ Getting Started
 - [Установка и запуск](Getting-Started)
@@ -11,7 +11,7 @@
   - [Загрузка прошивки](Getting-Started#загрузка-прошивки)
   - [Serial Monitor](Getting-Started#serial-monitor)
   - [Отладка](Getting-Started#отладка)
-  - [Objdump для анализа дисассембилированного файла](Getting-Started#objdump-для-анализа-дисассембилированного-файла)
+  - [Objdump](Getting-Started#objdump-анализ-прошивки)
 
 ## 📘 Project Overview
 - [Описание проекта](Project-Overview)
