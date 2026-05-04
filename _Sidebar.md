@@ -1,6 +1,6 @@
 ## 🏠 Home
 - [YADRO Multi Clock Wiki](Home)
-  - [Навигация](Home#навигация)
+  - [Обобщенное содержание](Home#обобщенное-содержание)
 
 ## ✅ Getting Started
 - [Установка и запуск](Getting-Started)
