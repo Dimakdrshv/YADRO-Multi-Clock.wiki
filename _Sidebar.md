@@ -32,6 +32,10 @@
   - [Уровень драйверов](Project-Firmware#уровень-драйверов)
   - [Уровень сервисов](Project-Firmware#уровень-сервисов)
   - [Уровень приложения](Project-Firmware#уровень-приложения)
+    - [app_init.h / app_init.c](Project-Firmware#app_inith-app_initc)
+    - [app_events.h](Project-Firmware#app_eventsh)
+    - [app_commands.h](Project-Firmware#app_commandsh)
+    - [app_controller.h / app_controller.c](Project-Firmware#app_controllerh-app_controllerc)
   - [Вспомогательные файлы](Project-Firmware#вспомогательные-файлы)
 
 ## 📚 References
