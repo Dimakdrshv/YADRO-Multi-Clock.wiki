@@ -3,6 +3,15 @@
   - [Содержание](Home#содержание)
 
 ## ✅ Getting Started
+- [Установка и запуск](Getting-Started)
+  - [Установка](Getting-Started#установка)
+  - [Настройка отладчика (Windows)](Getting-Started#настройка-отладчика-windows)
+  - [Запуск](Getting-Started#запуск)
+  - [Сборка](Getting-Started#сборка)
+  - [Загрузка прошивки](Getting-Started#загрузка-прошивки)
+  - [Serial Monitor](Getting-Started#serial-monitor)
+  - [Отладка](Getting-Started#отладка)
+  - [Objdump для анализа дисассембилированного файла](Getting-Started#objdump-для-анализа-дисассембилированного-файла)
 
 ## 📘 Project Overview
 - [Описание проекта](Project-Overview)
