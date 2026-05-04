@@ -149,8 +149,10 @@ YADRO-Multi-Clock/
 Настройка определенной периферии производится в соответствии с ее даташитом.
 Дополнительно следует обратить внимание на конфигурацию выводов интерфейса `I2C`, в частности на активацию внутренних подтягивающих резисторов, необходимых для корректного функционирования шины. Необходимость данной настройки обусловлена требованиями временных диаграмм и особенностями работы интерфейса, представленными на соответствующих схемах и рисунках:
 
-<img width="684" height="246" alt="image" src="https://github.com/user-attachments/assets/e826ffe1-89f1-4a8d-8112-b3e9ef5d3141" />
-<img width="684" alt="image" src="https://github.com/user-attachments/assets/0e21b57e-2096-4792-af93-673100f97231" />
+<p align="center">
+  <img width="684" height="246" alt="image" src="https://github.com/user-attachments/assets/e826ffe1-89f1-4a8d-8112-b3e9ef5d3141" />
+  <img width="684" alt="image" src="https://github.com/user-attachments/assets/0e21b57e-2096-4792-af93-673100f97231" />
+</p>
 
 Более подробно с `PAD_CONFIG` можно ознакомиться в главе 3.14, раздел 3.14.1: [MIK32_datasheet_v2.2.2.pdf](https://github.com/user-attachments/files/27313762/MIK32_datasheet_v2.2.2.pdf)
 
@@ -161,7 +163,9 @@ YADRO-Multi-Clock/
 
 Общая картина работы прерывания данной системы представлена на рисунке ниже:
 
-<img width="800" height="1500" alt="Interrupt" src="https://github.com/user-attachments/assets/6f8f9054-007c-4306-a399-6383bfc58de4" />
+<p align="center">
+  <img width="800" height="1500" alt="Interrupt" src="https://github.com/user-attachments/assets/6f8f9054-007c-4306-a399-6383bfc58de4" />
+</p>
 
 Функции данных файлов:
 
@@ -308,7 +312,9 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\n buf_ready
 
 В первоначальной задумке проекта данного устройства вообще не должно было существовать, но он появился по причине того, что в модуле **RTC** не было предусмотрено ежесекундное прерывание. Мое лицо в тот момент разработки было примерно таким:
 
-<img width="498" height="351" alt="cat-judgemental-thebeatenbush-judge-judging" src="https://github.com/user-attachments/assets/5390063d-d3a4-4659-97ca-94df0dfb0624" />
+<p align="center">
+  <img width="498" height="351" alt="cat-judgemental-thebeatenbush-judge-judging" src="https://github.com/user-attachments/assets/5390063d-d3a4-4659-97ca-94df0dfb0624" />
+</p>
 
 Но тем не менее, да, данное устройство нужно исключительно для того, чтобы формировать прерывание каждую секунду.
 
@@ -368,17 +374,25 @@ MTIMER_delay_ms(DHT11_POWER_STABILIZE_DELAY_MS);
 
 Функция `DHT11_send_start_signal()` выполняет функцию, описанную на рисунке ниже:
 
-<img width="718" height="278" alt="image" src="https://github.com/user-attachments/assets/b7dcce8f-c059-4121-af3f-6d0e531d757e" />
+<p align="center">
+  <img width="718" height="278" alt="image" src="https://github.com/user-attachments/assets/b7dcce8f-c059-4121-af3f-6d0e531d757e" />
+</p>
 
 Функция `DHT11_read_byte(uint8_t *byte)` выполняет функцию, описанную на рисунках ниже:
 
-<img width="700" height="124" alt="image" src="https://github.com/user-attachments/assets/e357e468-7531-4b30-849e-66b1d97de062" />
+<p align="center">
+  <img width="700" height="124" alt="image" src="https://github.com/user-attachments/assets/e357e468-7531-4b30-849e-66b1d97de062" />
+</p>
 
-<img width="700" height="244" alt="image" src="https://github.com/user-attachments/assets/3f5a6297-bfde-45dc-8c48-8409c4e72370" />
+<p align="center">
+  <img width="700" height="244" alt="image" src="https://github.com/user-attachments/assets/3f5a6297-bfde-45dc-8c48-8409c4e72370" />
+</p>
 
 Функция `DHT11_read_data(uint8_t data[DHT11_DATA_BYTES])` вызывает ранее описанные функции в нужном порядке + выполняет функцию, указанную на рисунке ниже:
 
-<img width="715" height="254" alt="image" src="https://github.com/user-attachments/assets/9588b173-a6b6-4b6f-9c2c-a59cf5903ea9" />
+<p align="center">
+  <img width="715" height="254" alt="image" src="https://github.com/user-attachments/assets/9588b173-a6b6-4b6f-9c2c-a59cf5903ea9" />
+</p>
 
 По итогу, функция `DHT11_read(uint32_t* data)` вызывает функцию `DHT11_read_data(uint8_t data[DHT11_DATA_BYTES])`, а после чего считывает полученное значение во внутренний буфер.
 
@@ -386,7 +400,9 @@ MTIMER_delay_ms(DHT11_POWER_STABILIZE_DELAY_MS);
 
 Получаемые с датчика данные соответствуют следующей структуре:
 
-<img width="693" height="354" alt="image" src="https://github.com/user-attachments/assets/07b6e1f9-79fa-48c4-aab7-796b0fd1b729" />
+<p align="center">
+  <img width="693" height="354" alt="image" src="https://github.com/user-attachments/assets/07b6e1f9-79fa-48c4-aab7-796b0fd1b729" />
+</p>
 
 Хоть в даташите и написано, что датчик возвращает десятые доли значений температуры и влажности воздуха, но мной было принято ~~героическое~~ решение работать только с целыми числами.
 
@@ -404,7 +420,9 @@ MTIMER_delay_ms(DHT11_POWER_STABILIZE_DELAY_MS);
 
 Инициализация драйвера в файле `i2c_driver.c` производилась в соответствии с даташитом:
 
-<img width="337" height="589" alt="image" src="https://github.com/user-attachments/assets/abe30a23-e9f0-461a-92a5-795b51da9da7" />
+<p align="center">
+  <img width="337" height="589" alt="image" src="https://github.com/user-attachments/assets/abe30a23-e9f0-461a-92a5-795b51da9da7" />
+</p>
 
 Сразу отвечу на возникающие вопросы:
 
@@ -445,9 +463,13 @@ uint8_t delay = 3u;
 
 Задача: установить значения данных регистров, чтобы попасть в нужный режим и соответствовать таблицам:
 
-<img width="730" height="477" alt="image" src="https://github.com/user-attachments/assets/5bccc13c-9140-4d0f-ba7a-50278a9af981" />
+<p align="center">
+  <img width="730" height="477" alt="image" src="https://github.com/user-attachments/assets/5bccc13c-9140-4d0f-ba7a-50278a9af981" />
+</p>
 
-<img width="457" height="651" alt="image" src="https://github.com/user-attachments/assets/510afa83-4351-4147-a0a5-82c60dc8c92b" />
+<p align="center">
+  <img width="457" height="651" alt="image" src="https://github.com/user-attachments/assets/510afa83-4351-4147-a0a5-82c60dc8c92b" />
+</p>
 
 Вариант 1: Использовать онлайн калькулятор для расчета значений этих регистров. Вариант хороший, я использовал от STM32 - не получилось, потому что слишком агрессивная настройка, такое железо не прощает.
 
@@ -469,7 +491,9 @@ uint8_t delay = 3u;
 
 Реализация отправки данных реализовано в соответствии с этой блок-схемой, представленной в даташите:
 
-<img width="704" height="844" alt="image" src="https://github.com/user-attachments/assets/21113485-df3b-4962-9e28-7f63ab14203c" />
+<p align="center">
+  <img width="704" height="844" alt="image" src="https://github.com/user-attachments/assets/21113485-df3b-4962-9e28-7f63ab14203c" />
+</p>
 
 За исключением того, что в моей реализации включен AUTOEND, убрано условие с проверкой регистра TC, так как он не будет работать из-за включенного AUTOEND и добавлена проверка на занятость передатчика.
 
@@ -509,7 +533,9 @@ uint8_t delay = 3u;
 
 1. Во-первых, рассмотрим электронную схему дисплея:
 
-<img width="949" height="564" alt="image" src="https://github.com/user-attachments/assets/07815803-4745-4211-a88c-37d587f55192" />
+<p align="center">
+  <img width="949" height="564" alt="image" src="https://github.com/user-attachments/assets/07815803-4745-4211-a88c-37d587f55192" />
+</p>
 
 Как видно из данной схемы:
 
@@ -549,7 +575,9 @@ uint8_t delay = 3u;
 [DATA3 DATA2 DATA1 DATA0 1 0 0 RS]
 ```
 
-<img width="972" height="654" alt="image" src="https://github.com/user-attachments/assets/04c159c9-288e-4eed-a5aa-54e66df91fb9" />
+<p align="center">
+  <img width="972" height="654" alt="image" src="https://github.com/user-attachments/assets/04c159c9-288e-4eed-a5aa-54e66df91fb9" />
+</p>
 
 3. В-третьих, после того как мы разобрались, как работает дисплей, необходимо рассмотреть, из каких компонентов он состоит:
 
@@ -567,14 +595,17 @@ uint8_t delay = 3u;
 
 Виды команд:
 
-<img width="899" height="754" alt="image" src="https://github.com/user-attachments/assets/277746bb-5017-4fea-9ef1-eb8947e34302" />
+<p align="center">
+  <img width="899" height="754" alt="image" src="https://github.com/user-attachments/assets/277746bb-5017-4fea-9ef1-eb8947e34302" />
+</p>
 
 Более подробно о каждой команде можно узнать тут: [LCD Commands](https://www.kitsandparts.com/tutorials/LCDstuff/LCD%20Commands.html).
 
 4. В-четвертых, как заключение, разберем начало работы с дисплеем, а именно его инициализацию, которая выполняется в соответствии с данным рисунком:
 
-<img width="509" height="535" alt="image" src="https://github.com/user-attachments/assets/b4d486f3-5ebd-4a5f-97c5-63ae0c79b510" />
-
+<p align="center">
+  <img width="509" height="535" alt="image" src="https://github.com/user-attachments/assets/b4d486f3-5ebd-4a5f-97c5-63ae0c79b510" />
+</p>
 
 ## Уровень сервисов
 ## Уровень приложения
