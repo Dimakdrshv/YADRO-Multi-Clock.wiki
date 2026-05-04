@@ -5,6 +5,7 @@
 # Обобщенное содержание
 
 * [Описание проекта](Project-Overview)
+* [Установка и запуск](Getting-Started)
 * [Используемое оборудование](Project-Hardware)
 * [Архитектура прошивки](Project-Firmware)
 * [Используемые источники](References)
