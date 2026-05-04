@@ -2,6 +2,8 @@
 - [YADRO Multi Clock Wiki](Home)
   - [Содержание](Home#содержание)
 
+## ✅ Getting Started
+
 ## 📘 Project Overview
 - [Описание проекта](Project-Overview)
   - [Название проекта](Project-Overview#название-проекта)
