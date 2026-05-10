@@ -43,6 +43,7 @@
     - [app_events.h](Project-Firmware#app_eventsh)
     - [app_controller.h / app_controller.c](Project-Firmware#app_controllerh-app_controllerc)
   - [Вспомогательные файлы](Project-Firmware#вспомогательные-файлы)
+  - [Тестирование](Project-Firmware#тестирование)
 
 ## ✅ Getting Started
 - [Установка и запуск](Getting-Started)
